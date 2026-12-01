@@ -1,12 +1,7 @@
-pull_request_rules:
-  - name: abos-dismiss-4529
-    conditions:
-      - base = main
-    actions:
-      dismiss_reviews: {}
 merge_protections:
-  - name: abos-protect-4602
+  - name: abos-protect-7004
     if:
       - base = main
     success_conditions:
       - "#approved-reviews-by >= 1"
+      - check-success = ci
